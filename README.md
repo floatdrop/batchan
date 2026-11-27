@@ -5,6 +5,9 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/floatdrop/batchan.svg)](https://pkg.go.dev/github.com/floatdrop/batchan)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+> [!CAUTION]
+> This repository is archived. Utility moved to [chan](https://github.com/floatdrop/chan) library.
+
 A lightweight Go library for batching values from a channel with support for size-based and optional timeout-based flushing.
 
 ## Features
